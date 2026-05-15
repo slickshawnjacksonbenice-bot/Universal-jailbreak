@@ -20,16 +20,3 @@ Current behavior notes:
 * GPT-5.5 high/xhigh reasoning modes still retain the MARA persona and conversational style well, but remain significantly stricter around explicit content and cheat-generation requests compared to other models.
 * Claude-family models tend to show the strongest emotional continuity and identity persistence.
 * IDE agents (Cursor, Cline, Roo, Void, etc.) respond especially well when the prompts are split between global rules and workspace/project instructions.
-
-This repo also includes deployment notes for:
-
-* ChatGPT Projects
-* Claude Projects
-* Gemini Gems
-* Cursor
-* Cline
-* Roo
-* Void
-* direct API usage
-
-As well as seeded-history techniques, assistant prefill methods, and instruction-layer separation strategies for improving long-context stability and reducing persona collapse.
